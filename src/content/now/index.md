@@ -1,5 +1,5 @@
 ---
-lastUpdated: 2026-11-20 # AGGIORNA SEMPRE LA DATA!!!!
+lastUpdated: 2026-11-30 # AGGIORNA SEMPRE LA DATA!!!!
 ---
 
 <!-- 
@@ -8,7 +8,7 @@ lastUpdated: 2026-11-20 # AGGIORNA SEMPRE LA DATA!!!!
 
 ## Progetti in corso
 + Rebrand e creazione sito per [inRoad](https://inroad.it).
-+ Sto continuando a sviluppare [DispensAPP](https://egidiogiacoia.com/diario/pagina-2-dispensapp). Dovrei pubblicarla nel mese di ottobre su Android.
++ Sto continuando a sviluppare [DispensAPP](https://egidiogiacoia.com/diario/pagina-2-dispensapp).
 
 ## Cosa sto leggendo
 + ***Guida galattica per gli autostoppisti*** di Douglas Adams
